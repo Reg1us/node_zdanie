@@ -5,7 +5,10 @@ const app = express();
 const images = [
     '/images/obrazek1.jpg',
     '/images/obrazek2.jpg',
-    '/images/obrazek3.jpg'
+    '/images/obrazek3.jpg',
+    '/images/obrazek4.jpg',
+    '/images/obrazek5.jpg',
+    '/images/obrazek6.jpg'
 ];
 
 app.use(express.static(path.join(__dirname, 'public')));
